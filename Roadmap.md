@@ -7,5 +7,5 @@
 - Adding classification of 'missed win' / 'miss' moves. If you want, you can implement this yourself and open a pull request, but I myself am not planning on it right now.
 - Adding support for any other chess engine than Stockfish.
 
-Anything listed here is subject to change so yeah
+_Anything listed here is subject to change so yeah_
 
