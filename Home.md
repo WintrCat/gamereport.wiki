@@ -1,4 +1,4 @@
-Welcome to WintrCat's Game Report Wiki!
+Welcome to WintrCat's Game Report wiki!
 
 Any useful information that is not in the README.md will be in here.
 
